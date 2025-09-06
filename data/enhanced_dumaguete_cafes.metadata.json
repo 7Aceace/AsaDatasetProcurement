@@ -1,0 +1,124 @@
+{
+  "dataset_info": {
+    "name": "Dumaguete City Cafe Dataset",
+    "description": "Enhanced cafe dataset for machine learning model training",
+    "version": "2.0",
+    "created_date": "2025-08-15T15:41:39.081744",
+    "total_records": 55,
+    "total_features": 47,
+    "geographic_scope": "Dumaguete City and nearby towns (Valencia, Bacong, Sibulan)",
+    "intended_use": "Machine learning model training for cafe recommendation systems"
+  },
+  "data_sources": {
+    "providers": {
+      "osm": 55
+    },
+    "collection_methods": [
+      "Google Places API",
+      "OpenStreetMap Overpass API"
+    ]
+  },
+  "quality_metrics": {
+    "average_quality_score": 0.5381818181818182,
+    "average_completeness": 0.22870909090909086,
+    "records_with_ratings": 0,
+    "records_with_contact": 55
+  },
+  "geographic_distribution": {
+    "in_city_center": 52,
+    "latitude_range": [
+      9.2796717,
+      9.3237944
+    ],
+    "longitude_range": [
+      123.2495572,
+      123.3123836
+    ]
+  },
+  "feature_categories": {
+    "identification": [
+      "place_id",
+      "name",
+      "formatted_address",
+      "latitude",
+      "longitude"
+    ],
+    "business_metrics": [
+      "rating",
+      "price_level",
+      "user_ratings_total",
+      "phone",
+      "website"
+    ],
+    "temporal": [
+      "opening_hours_text",
+      "mon_hours",
+      "tue_hours",
+      "wed_hours",
+      "thu_hours",
+      "fri_hours",
+      "sat_hours",
+      "sun_hours"
+    ],
+    "services": [
+      "delivery",
+      "takeout",
+      "dine_in",
+      "wifi",
+      "parking",
+      "outdoor_seating"
+    ],
+    "classification": [
+      "types",
+      "cuisine_type",
+      "atmosphere"
+    ],
+    "ml_location": [
+      "is_in_dumaguete_center",
+      "distance_to_university",
+      "distance_to_downtown"
+    ],
+    "ml_business": [
+      "has_reviews",
+      "review_count_category",
+      "rating_category",
+      "price_category"
+    ],
+    "ml_services": [
+      "service_variety_score",
+      "digital_presence_score"
+    ],
+    "ml_temporal": [
+      "operates_weekends",
+      "operates_late",
+      "total_operating_hours"
+    ],
+    "ml_text": [
+      "name_length",
+      "is_chain",
+      "has_coffee_in_name",
+      "has_cafe_in_name"
+    ],
+    "ml_quality": [
+      "data_quality_score",
+      "completeness_score"
+    ]
+  },
+  "column_descriptions": {
+    "place_id": "Unique identifier from data provider",
+    "name": "Business name of the cafe",
+    "formatted_address": "Complete address string",
+    "latitude": "Latitude coordinate (decimal degrees)",
+    "longitude": "Longitude coordinate (decimal degrees)",
+    "rating": "Average customer rating (1-5 scale)",
+    "price_level": "Price level indicator (1-4 scale)",
+    "user_ratings_total": "Total number of customer reviews",
+    "data_quality_score": "Computed quality score (0-1 scale)",
+    "completeness_score": "Data completeness ratio (0-1 scale)",
+    "is_in_dumaguete_center": "Boolean: within 2km of city center",
+    "distance_to_university": "Distance to Silliman University (km)",
+    "distance_to_downtown": "Distance to downtown area (km)",
+    "service_variety_score": "Ratio of available services (0-1 scale)",
+    "digital_presence_score": "Online presence indicator (0-1 scale)"
+  }
+}

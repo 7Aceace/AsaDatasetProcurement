@@ -1,0 +1,11 @@
+# Simple requirements for Dumaguete Cafe Builder
+# Core dependencies only
+
+# Data manipulation and CSV export
+pandas>=2.1.0
+
+# HTTP client for API requests
+httpx>=0.25.0
+
+# Beautiful console output and progress bars
+rich>=13.7.0

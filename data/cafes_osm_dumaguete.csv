@@ -1,0 +1,62 @@
+provider,place_id,name,formatted_address,latitude,longitude,types,price_level,rating,user_ratings_total,website,phone,opening_hours_text,mon_hours,tue_hours,wed_hours,thu_hours,fri_hours,sat_hours,sun_hours,delivery,takeout,dine_in,cuisine_tags
+osm,node:1214420425,,,9.3099748,123.3091868,cafe,,,,,,,,,,,,,,,,,
+osm,node:2654899831,Qyosko,"Santa Rosa Street, Dumaguete",9.303695,123.3081416,cafe,,,,,,Mo-Sa 08:30-21:00,,,,,,,,,,,filipino
+osm,node:2900165527,Bo's Coffee,Rizal Avenue,9.3097922,123.3091088,cafe,,,,,,07:00-22:00,,,,,,,,,,,breakfast;cake;coffee_shop
+osm,node:2934890041,Sison's Painitan,,9.3053053,123.306429,cafe,,,,,,,,,,,,,,,,,regional
+osm,node:2936618694,Lourdes Teves' Painitan,,9.305497,123.3064189,cafe,,,,,,,,,,,,,,,,,regional
+osm,node:2936618699,Natividad's Painitan,,9.3056353,123.3064123,cafe,,,,,,,,,,,,,,,,,
+osm,node:2938372953,Mameng's Painitan,,9.3055486,123.3064117,cafe,,,,,,,,,,,,,,,,,
+osm,node:2938372958,The Bean Connection,,9.3082154,123.3078763,cafe,,,,,,,,,,,,,,,,,
+osm,node:2938372959,The Bean Connection,"Silliman Avenue, Dumaguete",9.3104204,123.3071484,cafe,,,,,,,,,,,,,,,,,
+osm,node:2938372960,Veling's Painitan,,9.3055856,123.3064146,cafe,,,,,,,,,,,,,,,,,
+osm,node:2943352533,Café Mamia,San Jose Street,9.3081574,123.3089091,cafe,,,,,+635236959;+639177079848,07:30-21:00,,,,,,,,,,,bistro
+osm,node:2943991660,2 Story Kitchen,,9.3077971,123.3088297,cafe,,,,,,,,,,,,,,,,,korean
+osm,node:2945115316,Galing Kapé,,9.3261431,123.2981402,cafe,,,,,,,,,,,,,,,,,
+osm,node:3479048935,Cafe Laguna,San Jose Street,9.3080109,123.3082099,cafe,,,,,,,,,,,,,,,,,
+osm,node:3492623180,Cafe Oppa,,9.3086623,123.3089701,cafe,,,,,,,,,,,,,,,,,korean
+osm,node:3500791810,Abby's by Pinky,,9.3093572,123.3087418,cafe,,,,,,,,,,,,,,,,,sandwich
+osm,node:3707448309,Alviola's Painitan,,9.305786,123.306402,cafe,,,,,,,,,,,,,,,,,
+osm,node:3707452935,Mels Cafe,,9.3072464,123.3087959,cafe,,,,,,,,,,,,,,,,,
+osm,node:3830163489,Myprime Internet Cafe,,9.3082101,123.3072054,cafe,,,,,,,,,,,,,,,,,
+osm,node:4231148891,Gourmet Cafe coffee shop,,9.3066185,123.3023138,cafe,,,,,,,,,,,,,,,,,
+osm,node:5870283971,The Rollin Pin,,9.311935,123.3078489,cafe,,,,,,,,,,,,,,,,,coffee_shop;breakfast;bakery
+osm,node:6453770685,GraviTea,,9.3069234,123.3089197,cafe,,,,,,,,,,,,,,,,,
+osm,node:6610189187,Cafe Lucio,,9.3237944,123.3071067,cafe,,,,,,,,,,,,,,,,,
+osm,node:6680788655,Roots,Flores Avenue Extension,9.3237338,123.311692,cafe,,,,,,,,,,,,,,,,,
+osm,node:6829151585,Starbucks,"4 & 6, Rizal Boulevard",9.306049,123.3101633,cafe,,,,,,,,,,,,,,,,,coffee_shop
+osm,node:7258425386,#Hashtag,,9.3104913,123.3002466,cafe,,,,,,,,,,,,,,,,,
+osm,node:9576657287,Ground Zero,,9.309414,123.3083192,cafe,,,,,,,,,,,,,,,,,
+osm,node:9889497168,Coffee Collective,,9.3271427,123.3101615,cafe,,,,,,,,,,,,,,,,,
+osm,node:10050226056,Sharetea,,9.3079731,123.3083254,cafe,,,,,,,,,,,,,,,,,bubble_tea
+osm,node:10848125257,Babii Tea,,9.3096,123.3082864,cafe,,,,https://pouch.ph/babiitea,,,,,,,,,,,,,
+osm,node:10848130291,Kōhī,Hibbard Avenue,9.3151361,123.3072399,cafe,,,,,,Mo-Sa 07:30-20:30; Su off,,,,,,,,,,,
+osm,node:10861811823,Cafe Estacion,,9.3035505,123.3073133,cafe,,,,https://pouch.ph/cafeestacion,,,,,,,,,,,,,
+osm,node:10866507254,Brewskis,,9.3150235,123.2991696,cafe,,,,https://pouch.ph/brewskis,,,,,,,,,,,,,
+osm,node:11217880392,Macao Imperial Tea,,9.2987677,123.3033047,cafe,,,,,,Mo-Su 10:00-21:00,,,,,,,,,,,bubble_tea
+osm,node:11217880393,Gong Cha,,9.2982089,123.3040745,cafe,,,,,,Mo-Su 10:00-21:00,,,,,,,,,,,bubble_tea
+osm,node:11393158675,Hangout Cafe,Hibbard Avenue,9.311895,123.3075487,cafe,,,,,,,,,,,,,,,,,
+osm,node:11896433090,Breadworth,,9.307688,123.309464,cafe,,,,,,,,,,,,,,,,,
+osm,node:12125901401,Tiffles,,9.3262572,123.2978526,cafe,,,,,,,,,,,,,,,,,
+osm,node:12272201988,Starbucks,,9.3221882,123.2992435,cafe,,,,,,Mo-Su 06:00-23:00,,,,,,,,,,,coffee_shop
+osm,node:12385614538,Bai Cafe Coffee & Resto,,9.3180574,123.2971345,cafe,,,,,,,,,,,,,,,,,
+osm,node:12437947301,Buglas Isla Cafe,,9.3203595,123.3106785,cafe,,,,,,,,,,,,,,,,,
+osm,node:12447102002,Kapeng Lokal,,9.3284671,123.3098048,cafe,,,,,,"Mo-Su,PH 06:00-22:00",,,,,,,,,,,
+osm,node:12460417101,Sans Rival - Bistro-Bar-Restaurant,,9.3226438,123.3120696,cafe,,,,,,Mo-Su 10:00-21:00,,,,,,,,,,,
+osm,node:12460417201,UCC Café Terrace,,9.3222646,123.3121017,cafe,,,,,,Mo-Su 07:00-22:00,,,,,,,,,,,
+osm,node:12461984201,Kava,,9.3254843,123.3068623,cafe,,,,,,,,,,,,,,,,,
+osm,node:12496221467,Kape Negrense Brew,,9.3255828,123.3110696,cafe,,,,,,,,,,,,,,,,,
+osm,node:12497679888,La Essencia Cafe,,9.3089384,123.3059388,cafe,,,,,,Mo-Su 10:00-20:00,,,,,,,,,,,
+osm,node:12570847545,Sintral,"Rizal Avenue, Dumaguete",9.3101647,123.3091042,cafe,,,,,,,,,,,,,,,,,
+osm,node:12588868257,Hemingway,,9.3145795,123.2977257,cafe,,,,,,"Mo-Su,PH 12:00-24:00",,,,,,,,,,,
+osm,node:12592454942,Pickup Coffee,,9.2990221,123.3030188,cafe,,,,,,Mo-Su 10:00-21:00,,,,,,,,,,,
+osm,node:12608845753,Figaro,"Silliman Avenue, Dumaguete",9.3101623,123.3066707,cafe,,,,,,,,,,,,,,,,,coffee_shop
+osm,node:12612235953,Breadworth Bakery Cafe,,9.3230401,123.3117443,cafe,,,,,,Mo-Su 10:00-21:00,,,,,,,,,,,
+osm,node:12612235954,Gong Cha,,9.3230521,123.3119207,cafe,,,,,,Mo-Su 10:00-21:00,,,,,,,,,,,bubble_tea
+osm,node:12612415915,Brewthers,,9.3198486,123.2951387,cafe,,,,,,Mo-Sa 09:00-20:00,,,,,,,,,,,
+osm,node:12614235755,Overdose,Silliman Avenue,9.3099501,123.3049349,cafe,,,,,,,,,,,,,,,,,
+osm,node:12638162745,Xoxo Milk Tea House,,9.3233705,123.2977017,cafe,,,,,,Mo-Su 09:00-21:00,,,,,,,,,,,bubble_tea
+osm,node:12677972854,85° Artisan Cafe,,9.3174514,123.3033841,cafe,,,,,,,,,,,,,,,,,
+osm,node:12726144652,Aromar Coffee,,9.3201485,123.2973325,cafe,,,,,,,,,,,,,,,,,
+osm,node:12765882104,The Coffee Bean & Tea Leaf,,9.319914,123.3123836,cafe,,,,,,,,,,,,,,,,,coffee_shop
+osm,node:12955543701,Tom N Toms,,9.3090348,123.3093876,cafe,,,,,,Mo-Su 07:00-22:00,,,,,,,,,,,bagel;breakfast
+osm,way:1368910219,"But First, Coffee",,9.3066961,123.3086014,cafe,,,,,,,,,,,,,,,,,

@@ -1,0 +1,39 @@
+{
+  "total_cafes": 110,
+  "geographic_coverage": {
+    "dumaguete_city": 78,
+    "valencia": 23,
+    "sibulan": 8,
+    "bacong": 3
+  },
+  "data_quality": {
+    "avg_quality_score": 0.7663636363636359,
+    "avg_completeness": 0.5936727272727275,
+    "high_quality_cafes": 73
+  },
+  "business_info": {
+    "with_ratings": 102,
+    "with_reviews": 102,
+    "with_phone": 71,
+    "with_website": 33,
+    "with_hours": 98
+  },
+  "cuisine_distribution": {
+    "cafe": 74,
+    "food_establishment": 30,
+    "bakery": 6
+  },
+  "rating_distribution": {
+    "excellent": 59,
+    "good": 35,
+    "no_rating": 8,
+    "average": 6,
+    "poor": 1,
+    "below_average": 1
+  },
+  "price_distribution": {
+    "unknown": 95,
+    "moderate": 13,
+    "budget": 2
+  }
+}
